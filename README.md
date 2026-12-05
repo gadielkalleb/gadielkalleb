@@ -14,13 +14,45 @@ I build reliable software at the intersection of cloud architecture, artificial 
 
 ## Technical stack
 
-<div align="center">
+### Languages & application engineering
 
-[![TypeScript, JavaScript, Node.js, AWS, Docker, Linux, Git, GitHub and GitHub Actions](https://skillicons.dev/icons?i=ts,js,nodejs,aws,docker,linux,git,github,githubactions&perline=9)](https://skillicons.dev)
+[![TypeScript, JavaScript, Node.js, Express, React, GraphQL](https://skillicons.dev/icons?i=ts,js,nodejs,express,react,graphql&perline=12)](https://skillicons.dev)
 
-`AWS Lambda` · `DynamoDB` · `API Gateway` · `Cognito`
+`React Native` · `REST APIs` · `BFF` · `WebSocket` · `Socket.IO` · `JWT` · `Swagger`
 
-</div>
+### Cloud & infrastructure
+
+[![AWS, Terraform, Docker, Linux, Cloudflare](https://skillicons.dev/icons?i=aws,terraform,docker,linux,cloudflare&perline=12)](https://skillicons.dev)
+
+`Lambda` · `Step Functions` · `API Gateway` · `SQS` · `SNS` · `S3` · `Cognito` · `ECS` · `Fargate` · `Serverless Framework`
+
+### Databases & persistence
+
+[![MongoDB, MySQL, DynamoDB](https://skillicons.dev/icons?i=mongodb,mysql,dynamodb&perline=12)](https://skillicons.dev)
+
+`Aurora` · `Mongoose` · `Sequelize`
+
+### DevOps, quality & observability
+
+[![Git, GitHub, GitHub Actions, Jest](https://skillicons.dev/icons?i=git,github,githubactions,jest&perline=12)](https://skillicons.dev)
+
+`CI/CD` · `LocalStack` · `Supertest` · `ESLint` · `Prettier` · `Datadog` · `CloudWatch`
+
+### AI engineering & automation
+
+**OpenAI Codex** · **Claude / Claude Code** · **OpenAI** · **Gemini**
+
+`MCP` · `Hermes Agent` · `LLMs` · `Tool Calling` · `Agent Orchestration` · `Memory Systems` · `Playwright` · `Composio` · `Google Workspace`
+
+### Architecture
+
+`Distributed Systems` · `Event-driven Architecture` · `Microservices` · `Clean Architecture` · `Serverless`
+
+### Exploration & additional technologies
+
+[![Python, PHP, Rust, Elixir, Flutter, Vue, Nuxt, Gatsby, PostgreSQL](https://skillicons.dev/icons?i=python,php,rust,elixir,flutter,vue,nuxtjs,gatsby,postgres&perline=12)](https://skillicons.dev)
+
+`Web3.js` · `Ethers.js` · `Celo` · `Redux`
 
 ## Research & development
 
