@@ -43,7 +43,7 @@ Explore my [public repositories](https://github.com/gadielkalleb?tab=repositorie
 
 <div align="center">
 
-<img src="./assets/signal.svg" width="100%" alt="Animated signal divider" />
+<img src="./assets/companion-physics.svg" width="100%" alt="Hidden Architect — animated companion walking and colliding with blocks" />
 
 <sub>BUILD. EXPERIMENT. EVOLVE.</sub>
 
